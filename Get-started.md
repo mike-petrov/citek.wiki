@@ -13,4 +13,5 @@
 `cd backend`<br/>
 `python3 -m venv env`<br/>
 `env\Scripts\pip install -r requirements.txt`<br/>
+`env\Scripts\python -m pip install pymongo[srv]`<br/>
 `env\Scripts\python run.py`
