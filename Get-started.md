@@ -15,10 +15,11 @@
 Создаем виртуальное окружение:<br/>
 Для Windows:<br/>
 `python3 -m venv env`<br/>
-Для MAC OS:<br/>
-`python3 -m venv env`
-`source env/bin/activate`
-
 `env\Scripts\pip install -r requirements.txt`<br/>
 `env\Scripts\python -m pip install pymongo[srv]`<br/>
-`env\Scripts\python run.py`
+`env\Scripts\python run.py`<br/>
+
+Для MAC OS:<br/>
+`python3 -m venv env`<br/>
+`source env/bin/activate`<br/>
+`pip3 install flask flask_cors pymongo dnspython`<br/>
